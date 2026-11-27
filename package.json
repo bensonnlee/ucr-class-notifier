@@ -1,0 +1,21 @@
+{
+  "name": "ucr-class-notifier",
+  "private": true,
+  "type": "module",
+  "description": "Texts you when a waitlist spot opens in a UCR class. Also includes a bot that submits your registration plan in a logged-in Chrome.",
+  "scripts": {
+    "chrome": "sh launch-chrome.sh",
+    "start": "node bot.mjs",
+    "start:awake": "caffeinate -i node bot.mjs",
+    "watch": "node watch.mjs",
+    "watch:awake": "caffeinate -i node watch.mjs",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "playwright-core": "^1.50.0"
+  },
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  }
+}

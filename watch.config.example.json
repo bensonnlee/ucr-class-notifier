@@ -1,0 +1,16 @@
+{
+  "term": "202640",
+  "intervalSeconds": 60,
+  "crossCheck": true,
+  "crns": [
+    "39719",
+    {
+      "crn": "12345",
+      "label": "my other class"
+    }
+  ],
+  "notify": {
+    "method": "messages",
+    "to": "+19515551234"
+  }
+}
